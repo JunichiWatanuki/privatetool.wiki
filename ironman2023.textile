@@ -25,12 +25,13 @@
 |=.(JR中央線)|\2=. ↓　XXXX@728・快速 高尾行|
 |武蔵小金井 | 00:24 | 着 |
 
-
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/b553a59c-7922-4325-b9ae-340c88fec0d4(乗車券（高崎→水上）)!
 ![ironman2023_001](https://github.com/JunichiWatanuki/privatetool/assets/9293487/b553a59c-7922-4325-b9ae-340c88fec0d4)
 
-
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/ba226c31-fc2e-45a4-9645-063351380d0a(指定席券（高崎→水上）)!
 ![ironman2023_002](https://github.com/JunichiWatanuki/privatetool/assets/9293487/ba226c31-fc2e-45a4-9645-063351380d0a)
 
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/fdebfa1d-bc2b-4cd7-9a33-775c2053a80d(指定席券（水上→高崎）)!
 ![ironman2023_003](https://github.com/JunichiWatanuki/privatetool/assets/9293487/fdebfa1d-bc2b-4cd7-9a33-775c2053a80d)
 
 
