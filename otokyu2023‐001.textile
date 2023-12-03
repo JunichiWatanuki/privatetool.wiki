@@ -71,11 +71,6 @@
 |/2. 武蔵小金井 | 17:17（10分遅延） | 着 |
 
 
-!https://github.com/JunichiWatanuki/privatetool/assets/9293487/698846a8-ccc3-415f-9457-184779bad8ca(指定席券（東京→秋田）)!  
-!https://github.com/JunichiWatanuki/privatetool/assets/9293487/7f67033b-aa7a-49f9-b71b-144d92505b68(指定席券（秋田→東京）)!  
-!https://github.com/JunichiWatanuki/privatetool/assets/9293487/dc17dfde-9eb8-4c7a-a33f-ca09ce270a6e(指定席券（東京→立川）)!  
-
-
 ## Day3(Sunday)  
 
 |\3=. Day3(Sunday) |
@@ -94,3 +89,8 @@
 | 17:XX | 発 |
 |=.(JR東:中央線)|\2=. ↓　XXXXM@XXX・快速 武蔵小金井行|
 |/2. 武蔵小金井 | 17:XX | 着 |
+
+
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/698846a8-ccc3-415f-9457-184779bad8ca(指定席券（東京→秋田）)!  
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/7f67033b-aa7a-49f9-b71b-144d92505b68(指定席券（秋田→東京）)!  
+!https://github.com/JunichiWatanuki/privatetool/assets/9293487/dc17dfde-9eb8-4c7a-a33f-ca09ce270a6e(指定席券（東京→立川）)!  
